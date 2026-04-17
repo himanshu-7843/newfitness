@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yoga.fitx - Premium Yoga & Fitness | Mohnish Sir</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">Yoga<i>.fitx</i></a>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#coach">Coach</a></li>
+                <li><a href="#contact">Consultation</a></li>
+            </ul>
+            <div class="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section - High Impact CTA -->
+    <section id="hero" class="hidden-element">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Transform Your Body with Yoga</h1>
+                <p>Premium personalized training by Mohnish Sir. Real results for men. Join 50+ happy students.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn-primary pulse-animation">Free Consultation</a>
+                    <a href="#services" class="btn-secondary">View Services</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section - Value Proposition -->
+    <section id="services" class="section hidden-left">
+        <div class="container">
+            <h2 class="section-title">your physical health is directly connected to your mental health 
+            <p class="section-subtitle">   Choose Your Fitness Goal</p>
+            <div class="services-grid">
+                <div class="service-card hidden-element">
+                    <div class="card-icon">
+                        <i class="fas fa-weight-hanging"></i>
+                    </div>
+                    <h3>Weight Loss</h3>
+                    <p>Burn fat fast with targeted yoga flows for masculine physique.</p>
+                </div>
+                <div class="service-card hidden-element">
+                    <div class="card-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>Muscle Building</h3>
+                    <p>Strength yoga to build core power and athletic performance.</p>
+                </div>
+                <div class="service-card hidden-element">
+                    <div class="card-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Stress Relief</h3>
+                    <p>Warriors yoga + breathwork for mental strength.</p>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="#contact" class="btn-primary">Get Started Today</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coach Section - Trust Builder -->
+    <section id="coach" class="section hidden-right">
+        <div class="container">
+            <h2 class="section-title">Your Coach - Mohnish Sir</h2>
+            <p class="section-subtitle">15+ Years | 50+ Transformations | Male Fitness Specialist</p>
+            
+            <div class="about-grid">
+                <div class="about-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1552674609-e2f45a44b4a7?w=600&fit=crop" alt="Mohnish Sir - Male Fitness Coach" class="about-image" data-admin-photo="coach-photo">
+                    <div class="glass-decoration"></div>
+                </div>
+                <div class="glass-panel">
+                    <h3>Mission: transform your body at your home Transformation</h3>
+                    <p>Specialized yoga programs designed specifically for men. Build strength, lose fat, gain confidence.</p>
+                    <div class="stats-row">
+                        <div class="stat-box">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Transformed Men</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-number">15+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-number">98%</span>
+                            <span class="stat-label">Success Rate</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Consultation Form - Main CTA -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="glass-panel hidden-element">
+                <h2 class="section-title">Free Fitness Assessment</h2>
+                <p class="section-subtitle">BMI Calculator + Custom Plan in 24 Hours</p>
+                
+                <form id="consultationForm">
+                    <div class="form-grid">
+                        <div class="input-group">
+                            <input type="text" id="name" placeholder="Full Name *" required>
+                        </div>
+                        <div class="input-group">
+                            <input type="email" id="email" placeholder="Email *" required>
+                        </div>
+                        <div class="input-group">
+                            <input type="number" id="age" placeholder="Age" min="16" max="80">
+                        </div>
+                        <div class="input-group">
+                            <input type="number" id="weight" step="0.1" placeholder="Weight (kg)" min="30" max="200">
+                        </div>
+                        <div class="input-group">
+                            <input type="number" id="height" step="0.1" placeholder="Height (cm)" min="100" max="250">
+                        </div>
+                        <div class="input-group">
+                            <input type="text" id="bmi" placeholder="BMI auto-calculates" readonly>
+                        </div>
+                        <div class="input-group">
+                            <textarea id="problem" rows="4" placeholder="Your goal? (Fat loss, muscle gain, stress, etc.) *" required></textarea>
+                        </div>
+                    </div>
+                    <div style="text-align: center; margin-top: 2rem;">
+                        <button type="submit" class="btn-primary" style="font-size: 1.2rem; padding: 1.2rem 4rem;">
+                            <i class="fas fa-rocket"></i> Get My Custom Plan FREE
+                        </button>
+                    </div>
+                    <div id="formMessage" style="margin-top: 1.5rem; font-weight: 600;"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery/Proof Section -->
+    <section class="section hidden-left">
+        <div class="container">
+            <h2 class="section-title">Real Results</h2>
+            <p class="section-subtitle">Men Like You - Before & After</p>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1596044595618-21a0e7f829e5?w=400&h=350&fit=crop" alt="Male Fitness Transformation" data-admin-photo="service-1">
+                    <div class="gallery-overlay">
+                        <h4>-15kg Transformation</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1571019616781-4458e9f17e6c?w=400&h=350&fit=crop" alt="Male Yoga Fitness">
+                    <div class="gallery-overlay">
+                        <h4>Strength & Flexibility</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1617995040545-8b299b305cca?w=400&h=350&fit=crop" alt="Male Core Strength">
+                    <div class="gallery-overlay">
+                        <h4>Core Power Achieved</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="hidden-element">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h4>Yoga<i>.fitx</i></h4>
+                    <p>Men's fitness transformation specialist.</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#coach">Coach</a></li>
+                        <li><a href="#contact">Consultation</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <div class="social-icons">
+                        <a href="https://wa.me/918055492441" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="https://instagram.com/yogafitx" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://youtube.com/@yogafitx" aria-label="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="https://linkedin.com/company/yogafitx" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="mailto:hello@yogafitx.com" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 2rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.1); color: var(--text-secondary);">
+                <p>© 2024 Yoga.fitx | Mohnish Sir +91 8055492441 | Men's Fitness Transformation</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+    <script src="admin.js"></script>
+</body>
+</html>
